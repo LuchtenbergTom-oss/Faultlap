@@ -1,0 +1,9 @@
+{
+  "name": "FaultLab Diagnose-Trainer",
+  "short_name": "FaultLab",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#10151d",
+  "theme_color": "#10151d",
+  "lang": "de"
+}
